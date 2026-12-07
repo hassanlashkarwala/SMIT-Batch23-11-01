@@ -46,7 +46,6 @@
 // }
 // console.log(upDATED);
 
-
 // now i return the max & min number
 // let numbers = [10, 50, 30, 80, 20];
 
