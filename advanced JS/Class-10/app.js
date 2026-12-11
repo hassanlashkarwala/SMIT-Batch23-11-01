@@ -199,3 +199,119 @@
 // }
 // repeat();
 // Ye infinite recursion eventually maximum call stack size exceed kar degi.
+
+// =============
+// HOISTING 
+// =============
+// What is hoisting? 
+// Hoisting is JavaScript's behavior of processing variable and function declarations before executing the code in their respective scope.
+
+// in simple words: Hoisting ka matlab hai ke JavaScript execution se pehle declarations ko process karti hai is wajah se kuch variables aur functions ko unki declaration se pehle access kiya ja sakta hai, lekin ye depend karta hai ke humne unhein kis tarah declare kiya hai.
+
+// ex: 
+// console.log(name);
+// var name = "Hassan";
+
+// var name;
+// console.log(name);
+// name = "hassan";
+
+// let declaration hoisting
+// console.log(age);
+// let age = 22;
+
+// const declaration hoisting
+// console.log(city);
+// const city = "Karachi";
+
+// function declaration hoisting
+// greet();
+// function greet() {
+//     console.log("Hello Students!");
+// }
+
+// sayHello();
+// var sayHello = function() {
+//     console.log("Hello");
+// };
+
+// translate: var sayHello initially undefined hota hai. Jab JavaScript sayHello() execute karti hai, tab ye function nahi hota.
+
+// ============================================
+// Scope, Scope Chain & Lexical Environment
+// ============================================
+
+// What is scope? 
+// Scope determines where variables and functions can be accessed in JavaScript.
+
+// Three types of scope 
+// 1. Global Scope
+// 2. Function Scope
+// 3. Block Scope 
+
+// Which scope?  Global scope
+// let username = "Bilal";
+// function showName() {
+//     console.log(username);
+// }
+// showName();
+// console.log(username);
+
+
+// Which scope? 
+// function greet() {
+//     let message = "Welcome Students";
+//     console.log(message);
+// }
+// greet();
+// console.log(message);
+
+// if (true) {
+//     let age = 22;
+//     const name = "Hassan";
+//     console.log(age);
+//     console.log(name);
+// }
+// console.log(age);
+
+// if (true) {
+//     var a = 10;
+//     let b = 20;
+// }
+// console.log(a);
+// console.log(b);
+
+// A Lexical Environment is an internal structure that stores identifier bindings and maintains a reference to its outer lexical environment.
+
+// in simple words: JavaScript ko pata hota hai ke koi variable current scope mein available hai ya kisi outer scope mein.
+
+// let name = "Waseem";
+// function outer() {
+//     let course = "MERN Stack";
+//     function inner() {
+//         let batch = "Batch 23";
+//         console.log(name);
+//         console.log(course);
+//         console.log(batch);
+//     }
+//     inner();
+// }
+// outer();
+
+// The Scope Chain is the mechanism JavaScript uses to look for variables in the current scope and then in outer lexical environments.
+
+// let city = "Karachi";
+// function outer() {
+//     console.log(city);
+//     let country = "Pakistan";
+//     function inner() {
+//         let language = "JavaScript";
+//         console.log(country);
+//         console.log(language);
+//     }
+//     inner();
+// }
+// outer();
+
+// now one question is.
+// Can the global scope access the language variable?
