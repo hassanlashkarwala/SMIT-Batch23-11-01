@@ -75,11 +75,7 @@
 // const user = {
 //   name: "Ali"
 // };
-
 // introduce.call(user, "Karachi", "Developer");
-// Pehla argument this ke liye hai. Baqi arguments individually pass hote hain.
-
-
 
 // Apply() Method
 //  apply() bhi call() ki tarah function ko immediately execute karta hai aur this ki value set karta hai.
