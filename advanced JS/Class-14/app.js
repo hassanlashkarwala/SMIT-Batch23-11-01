@@ -1,5 +1,4 @@
 // First-Class Functions kya hote hain? 
-
 // JavaScript mein functions ko values ki tarah treat kar sakte hain. Hum unhein variables mein store, arguments mein pass aur return kar sakte hain.
 
 // Higher-Order Function kya hota hai? 
@@ -25,7 +24,6 @@
 // =====================================
 // OOPS (Object-Oriented Programming)
 // =====================================
-
 // Object-Oriented Programming (OOP) is a programming paradigm that organizes code around objects, which contain data (properties) and behavior (methods).
 
 // In simple words: OOP ek programming approach hai jisme hum apne code ko objects ki form mein organize karte hain. Har object ke paas apna data aur us data par perform hone wale actions ho sakte hain.
